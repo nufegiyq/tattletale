@@ -1,0 +1,9 @@
+# How long the Tattletale sniffles before he calls his mama.
+seconds-before-he-calls: 15
+# A normal zombie has 20.
+mama-health: 60
+
+# Where Java players download how the two of them look (tattletale-java.zip). Empty: they see plain zombies.
+# This is the file from the same release as the plugin. If you host your own, it must be exactly the one the plugin was built with. "local" only works for someone playing on the same computer as the server.
+# After changing it, type: tattletale pack
+java-pack-url: "https://github.com/nufegiyq/tattletale/releases/download/v0.1.0-alpha/tattletale-java.zip"
