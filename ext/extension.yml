@@ -1,0 +1,6 @@
+id: tattletale
+name: Tattletale
+main: tattletale.TattletaleExtension
+api: 2.11.0
+version: 0.1.0
+authors: [nufegiyq]
